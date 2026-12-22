@@ -33,9 +33,9 @@ RUN python3 -m pip install --no-cache-dir 'git+https://github.com/facebookresear
 
 RUN pip3 install --no-cache-dir Pillow==9.5.0
 RUN pip3 install --no-cache-dir timm==1.0.16
-RUN python3 -m pip install --no-cache-dir supervisely==6.73.553
-RUN pip3 install supervisely[model-benchmark]==6.73.553
-RUN pip3 install supervisely[training]==6.73.553
+RUN python3 -m pip install --no-cache-dir supervisely==6.74.14
+RUN pip3 install supervisely[model-benchmark]==6.74.14
+RUN pip3 install supervisely[training]==6.74.14
 
 RUN apt-get update && apt-get -y install curl
 
@@ -55,4 +55,4 @@ RUN pip3 install .
 
 ENV PYTHONPATH=/MaskDINO
 
-LABEL python_sdk_version="6.73.553"
+LABEL python_sdk_version="6.74.14"
