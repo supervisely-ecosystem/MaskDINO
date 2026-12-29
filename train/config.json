@@ -10,8 +10,8 @@
         "framework:MaskDINO"
     ],
     "description": "Dashboard to configure, start and monitor MaskDINO training",
-    "docker_image": "supervisely/maskdino:1.0.5",
-    "instance_version": "6.15.60",
+    "docker_image": "supervisely/maskdino:1.0.6",
+    "instance_version": "6.17.8",
     "entrypoint": "python3 -m uvicorn src.main:train.app --app-dir ./train --host 0.0.0.0 --port 8000 --ws websockets",
     "task_location": "workspace_tasks",
     "need_gpu": true,
